@@ -3,7 +3,7 @@
 
 package:
   name: r-framecleaner
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c7e0b27c58b0ca94d95a821f762a6e425ccd72423b737131c7ffe797d346c5e3
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
